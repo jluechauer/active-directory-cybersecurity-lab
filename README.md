@@ -2,7 +2,6 @@
 
 A hands-on cybersecurity home lab focused on network reconnaissance, Active Directory enumeration, authentication testing, Windows and Linux security investigation, packet analysis, service assessment, secure coding, and defensive validation.
 
-<badge-placeholder />
 
 ## Project status
 
